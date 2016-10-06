@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 19.2.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 981 311.5" style="enable-background:new 0 0 981 311.5;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:#262626;}
+	.st1{font-family:'Helvetica';}
+	.st2{font-size:11px;}
+	.st3{font-size:10px;}
+	.st4{font-size:8px;}
+	.st5{fill:none;stroke:#262626;stroke-linecap:square;stroke-miterlimit:10;}
+	.st6{fill:none;stroke:#0072BD;stroke-width:1.5;stroke-linecap:square;stroke-miterlimit:10;}
+	.st7{fill:none;stroke:#D95319;stroke-width:1.5;stroke-linecap:square;stroke-miterlimit:10;}
+	.st8{fill:#FFFFFF;}
+	.st9{font-size:9px;}
+	.st10{font-family:'MyriadPro-Regular';}
+	.st11{font-size:15px;}
+</style>
+<g transform="translate(278.0001,612.5)">
+	<text transform="matrix(1 0 0 1 -193.5 -324)" class="st0 st1 st2">Matrix Row M ( Column N = M )</text>
+</g>
+<g transform="translate(386,625)">
+	<text transform="matrix(1 0 0 1 -92 -350)" class="st0 st1 st3">x10</text>
+</g>
+<g transform="translate(398,620)">
+	<text transform="matrix(1 0 0 1 -87 -350)" class="st0 st1 st4">4</text>
+</g>
+<g>
+	<line class="st5" x1="37" y1="263.5" x2="287" y2="263.5"/>
+	<line class="st5" x1="37" y1="13.5" x2="287" y2="13.5"/>
+	<line class="st5" x1="37" y1="263.5" x2="37" y2="261"/>
+	<line class="st5" x1="78.7" y1="263.5" x2="78.7" y2="261"/>
+	<line class="st5" x1="120.3" y1="263.5" x2="120.3" y2="261"/>
+	<line class="st5" x1="162" y1="263.5" x2="162" y2="261"/>
+	<line class="st5" x1="203.7" y1="263.5" x2="203.7" y2="261"/>
+	<line class="st5" x1="245.3" y1="263.5" x2="245.3" y2="261"/>
+	<line class="st5" x1="287" y1="263.5" x2="287" y2="261"/>
+	<line class="st5" x1="37" y1="13.5" x2="37" y2="16"/>
+	<line class="st5" x1="78.7" y1="13.5" x2="78.7" y2="16"/>
+	<line class="st5" x1="120.3" y1="13.5" x2="120.3" y2="16"/>
+	<line class="st5" x1="162" y1="13.5" x2="162" y2="16"/>
+	<line class="st5" x1="203.7" y1="13.5" x2="203.7" y2="16"/>
+	<line class="st5" x1="245.3" y1="13.5" x2="245.3" y2="16"/>
+	<line class="st5" x1="287" y1="13.5" x2="287" y2="16"/>
+</g>
+<g transform="translate(153,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(194.6667,600.5)">
+	<text transform="matrix(1 0 0 1 -123 -325)" class="st0 st1 st3">0.5</text>
+</g>
+<g transform="translate(236.3333,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">1</text>
+</g>
+<g transform="translate(278,600.5)">
+	<text transform="matrix(1 0 0 1 -123 -325)" class="st0 st1 st3">1.5</text>
+</g>
+<g transform="translate(319.6667,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">2</text>
+</g>
+<g transform="translate(361.3333,600.5)">
+	<text transform="matrix(1 0 0 1 -123 -325)" class="st0 st1 st3">2.5</text>
+</g>
+<g transform="translate(403,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">3</text>
+</g>
+<g transform="translate(129,471.4999) rotate(-90)">
+	<text transform="matrix(1 0 0 1 310.4999 -119)" class="st0 st1 st2">GFLOPS</text>
+</g>
+<g>
+	<line class="st5" x1="37" y1="263.5" x2="37" y2="13.5"/>
+	<line class="st5" x1="287" y1="263.5" x2="287" y2="13.5"/>
+	<line class="st5" x1="37" y1="263.5" x2="39.5" y2="263.5"/>
+	<line class="st5" x1="37" y1="227.8" x2="39.5" y2="227.8"/>
+	<line class="st5" x1="37" y1="192.1" x2="39.5" y2="192.1"/>
+	<line class="st5" x1="37" y1="156.4" x2="39.5" y2="156.4"/>
+	<line class="st5" x1="37" y1="120.6" x2="39.5" y2="120.6"/>
+	<line class="st5" x1="37" y1="84.9" x2="39.5" y2="84.9"/>
+	<line class="st5" x1="37" y1="49.2" x2="39.5" y2="49.2"/>
+	<line class="st5" x1="37" y1="13.5" x2="39.5" y2="13.5"/>
+	<line class="st5" x1="287" y1="263.5" x2="284.5" y2="263.5"/>
+	<line class="st5" x1="287" y1="227.8" x2="284.5" y2="227.8"/>
+	<line class="st5" x1="287" y1="192.1" x2="284.5" y2="192.1"/>
+	<line class="st5" x1="287" y1="156.4" x2="284.5" y2="156.4"/>
+	<line class="st5" x1="287" y1="120.6" x2="284.5" y2="120.6"/>
+	<line class="st5" x1="287" y1="84.9" x2="284.5" y2="84.9"/>
+	<line class="st5" x1="287" y1="49.2" x2="284.5" y2="49.2"/>
+	<line class="st5" x1="287" y1="13.5" x2="284.5" y2="13.5"/>
+</g>
+<g transform="translate(149,596.5)">
+	<text transform="matrix(1 0 0 1 -122 -330.5)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(149,560.7857)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">100</text>
+</g>
+<g transform="translate(149,525.0714)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">200</text>
+</g>
+<g transform="translate(149,489.3571)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">300</text>
+</g>
+<g transform="translate(149,453.6429)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">400</text>
+</g>
+<g transform="translate(149,417.9286)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">500</text>
+</g>
+<g transform="translate(149,382.2143)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">600</text>
+</g>
+<g transform="translate(149,346.5)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">700</text>
+</g>
+<g>
+	<path class="st6" d="M38.7,263.4l1.7-0.2l3.3-0.8l6.7-2l13.3-2.6l26.7-2.1l53.3-1.2l106.7-0.6"/>
+	<path class="st7" d="M38.7,262.2l1.7-3.8l3.3-7.9l6.7-25.8l13.3-43.6l26.7-48.7l53.3-82.1l106.7-9.1"/>
+	<line class="st7" x1="35" y1="262.5" x2="42" y2="262.5"/>
+	<line class="st7" x1="38.5" y1="266" x2="38.5" y2="259"/>
+	<line class="st7" x1="37" y1="258.5" x2="44" y2="258.5"/>
+	<line class="st7" x1="40.5" y1="262" x2="40.5" y2="255"/>
+	<line class="st7" x1="40" y1="250.5" x2="47" y2="250.5"/>
+	<line class="st7" x1="43.5" y1="254" x2="43.5" y2="247"/>
+	<line class="st7" x1="47" y1="224.5" x2="54" y2="224.5"/>
+	<line class="st7" x1="50.5" y1="228" x2="50.5" y2="221"/>
+	<line class="st7" x1="60" y1="181.5" x2="67" y2="181.5"/>
+	<line class="st7" x1="63.5" y1="185" x2="63.5" y2="178"/>
+	<line class="st7" x1="87" y1="132.5" x2="94" y2="132.5"/>
+	<line class="st7" x1="90.5" y1="136" x2="90.5" y2="129"/>
+	<line class="st7" x1="140" y1="50.5" x2="147" y2="50.5"/>
+	<line class="st7" x1="143.5" y1="54" x2="143.5" y2="47"/>
+	<line class="st7" x1="247" y1="41.5" x2="254" y2="41.5"/>
+	<line class="st7" x1="250.5" y1="45" x2="250.5" y2="38"/>
+</g>
+<g>
+	<path class="st8" d="M48,46V21h62v25H48z"/>
+</g>
+<g transform="translate(370,363.1429)">
+	<text transform="matrix(1 0 0 1 -283 -333)" class="st1 st9">CPU</text>
+</g>
+<g>
+	<line class="st6" x1="54" y1="28.1" x2="84" y2="28.1"/>
+</g>
+<g transform="translate(370,373.8571)">
+	<text transform="matrix(1 0 0 1 -283 -333)" class="st1 st9">GPU</text>
+</g>
+<g>
+	<line class="st7" x1="54" y1="38.9" x2="84" y2="38.9"/>
+	<line class="st7" x1="66" y1="38.5" x2="73" y2="38.5"/>
+	<line class="st7" x1="69.5" y1="42" x2="69.5" y2="35"/>
+	<path class="st5" d="M48,46V21h62v25H48"/>
+</g>
+<g transform="translate(607.5001,613)">
+	<text transform="matrix(1 0 0 1 -198 -324)" class="st0 st1 st2">Matrix Row M (Column N = M/10)</text>
+</g>
+<g>
+	<line class="st5" x1="366" y1="264" x2="617" y2="264"/>
+	<line class="st5" x1="366" y1="13" x2="617" y2="13"/>
+	<line class="st5" x1="366" y1="264" x2="366" y2="261.5"/>
+	<line class="st5" x1="407.8" y1="264" x2="407.8" y2="261.5"/>
+	<line class="st5" x1="449.7" y1="264" x2="449.7" y2="261.5"/>
+	<line class="st5" x1="491.5" y1="264" x2="491.5" y2="261.5"/>
+	<line class="st5" x1="533.3" y1="264" x2="533.3" y2="261.5"/>
+	<line class="st5" x1="575.2" y1="264" x2="575.2" y2="261.5"/>
+	<line class="st5" x1="617" y1="264" x2="617" y2="261.5"/>
+	<line class="st5" x1="366" y1="13" x2="366" y2="15.5"/>
+	<line class="st5" x1="407.8" y1="13" x2="407.8" y2="15.5"/>
+	<line class="st5" x1="449.7" y1="13" x2="449.7" y2="15.5"/>
+	<line class="st5" x1="491.5" y1="13" x2="491.5" y2="15.5"/>
+	<line class="st5" x1="533.3" y1="13" x2="533.3" y2="15.5"/>
+	<line class="st5" x1="575.2" y1="13" x2="575.2" y2="15.5"/>
+	<line class="st5" x1="617" y1="13" x2="617" y2="15.5"/>
+</g>
+<g transform="translate(482,601)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(523.8333,601)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">2</text>
+</g>
+<g transform="translate(565.6667,601)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">4</text>
+</g>
+<g transform="translate(607.5,601)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">6</text>
+</g>
+<g transform="translate(649.3333,601)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">8</text>
+</g>
+<g transform="translate(691.1667,601)">
+	<text transform="matrix(1 0 0 1 -122 -325)" class="st0 st1 st3">10</text>
+</g>
+<g transform="translate(733,601)">
+	<text transform="matrix(1 0 0 1 -122 -325)" class="st0 st1 st3">12</text>
+</g>
+<g transform="translate(458,471.4999) rotate(-90)">
+	<text transform="matrix(1 0 0 1 310.4999 -119)" class="st0 st1 st2">GFLOPS</text>
+</g>
+<g>
+	<line class="st5" x1="366" y1="264" x2="366" y2="13"/>
+	<line class="st5" x1="617" y1="264" x2="617" y2="13"/>
+	<line class="st5" x1="366" y1="264" x2="368.5" y2="264"/>
+	<line class="st5" x1="366" y1="238.9" x2="368.5" y2="238.9"/>
+	<line class="st5" x1="366" y1="213.8" x2="368.5" y2="213.8"/>
+	<line class="st5" x1="366" y1="188.7" x2="368.5" y2="188.7"/>
+	<line class="st5" x1="366" y1="163.6" x2="368.5" y2="163.6"/>
+	<line class="st5" x1="366" y1="138.5" x2="368.5" y2="138.5"/>
+	<line class="st5" x1="366" y1="113.4" x2="368.5" y2="113.4"/>
+	<line class="st5" x1="366" y1="88.3" x2="368.5" y2="88.3"/>
+	<line class="st5" x1="366" y1="63.2" x2="368.5" y2="63.2"/>
+	<line class="st5" x1="366" y1="38.1" x2="368.5" y2="38.1"/>
+	<line class="st5" x1="366" y1="13" x2="368.5" y2="13"/>
+	<line class="st5" x1="617" y1="264" x2="614.5" y2="264"/>
+	<line class="st5" x1="617" y1="238.9" x2="614.5" y2="238.9"/>
+	<line class="st5" x1="617" y1="213.8" x2="614.5" y2="213.8"/>
+	<line class="st5" x1="617" y1="188.7" x2="614.5" y2="188.7"/>
+	<line class="st5" x1="617" y1="163.6" x2="614.5" y2="163.6"/>
+	<line class="st5" x1="617" y1="138.5" x2="614.5" y2="138.5"/>
+	<line class="st5" x1="617" y1="113.4" x2="614.5" y2="113.4"/>
+	<line class="st5" x1="617" y1="88.3" x2="614.5" y2="88.3"/>
+	<line class="st5" x1="617" y1="63.2" x2="614.5" y2="63.2"/>
+	<line class="st5" x1="617" y1="38.1" x2="614.5" y2="38.1"/>
+	<line class="st5" x1="617" y1="13" x2="614.5" y2="13"/>
+</g>
+<g transform="translate(478,597)">
+	<text transform="matrix(1 0 0 1 -122 -330.5)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(478,571.9)">
+	<text transform="matrix(1 0 0 1 -128 -330.5)" class="st0 st1 st3">20</text>
+</g>
+<g transform="translate(478,546.8)">
+	<text transform="matrix(1 0 0 1 -128 -330.5)" class="st0 st1 st3">40</text>
+</g>
+<g transform="translate(478,521.7)">
+	<text transform="matrix(1 0 0 1 -128 -330.5)" class="st0 st1 st3">60</text>
+</g>
+<g transform="translate(478,496.6)">
+	<text transform="matrix(1 0 0 1 -128 -330.5)" class="st0 st1 st3">80</text>
+</g>
+<g transform="translate(478,471.5)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">100</text>
+</g>
+<g transform="translate(478,446.4)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">120</text>
+</g>
+<g transform="translate(478,421.3)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">140</text>
+</g>
+<g transform="translate(478,396.2)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">160</text>
+</g>
+<g transform="translate(478,371.1)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">180</text>
+</g>
+<g transform="translate(478,346)">
+	<text transform="matrix(1 0 0 1 -133 -330.5)" class="st0 st1 st3">200</text>
+</g>
+<g>
+	<path class="st6" d="M366.4,263.8l0.4-0.2l0.8-1.2l1.7,0.2l3.3-5.2l6.7-8.8l13.4-9.5l26.8-7.1l53.5-3.7l107.1-2.4"/>
+	<path class="st7" d="M366.4,263.8l0.4-0.8l0.8-2.8l1.7-2.7l3.3-10l6.7-32.1l13.4-45.5l26.8-78.6l53.5,17.8l107.1-89.4"/>
+	<line class="st7" x1="363" y1="263.5" x2="370" y2="263.5"/>
+	<line class="st7" x1="366.5" y1="267" x2="366.5" y2="260"/>
+	<line class="st7" x1="363" y1="263.5" x2="370" y2="263.5"/>
+	<line class="st7" x1="366.5" y1="267" x2="366.5" y2="260"/>
+	<line class="st7" x1="364" y1="260.5" x2="371" y2="260.5"/>
+	<line class="st7" x1="367.5" y1="264" x2="367.5" y2="257"/>
+	<line class="st7" x1="366" y1="257.5" x2="373" y2="257.5"/>
+	<line class="st7" x1="369.5" y1="261" x2="369.5" y2="254"/>
+	<line class="st7" x1="369" y1="247.5" x2="376" y2="247.5"/>
+	<line class="st7" x1="372.5" y1="251" x2="372.5" y2="244"/>
+	<line class="st7" x1="376" y1="215.5" x2="383" y2="215.5"/>
+	<line class="st7" x1="379.5" y1="219" x2="379.5" y2="212"/>
+	<line class="st7" x1="389" y1="170.5" x2="396" y2="170.5"/>
+	<line class="st7" x1="392.5" y1="174" x2="392.5" y2="167"/>
+	<line class="st7" x1="416" y1="91.5" x2="423" y2="91.5"/>
+	<line class="st7" x1="419.5" y1="95" x2="419.5" y2="88"/>
+	<line class="st7" x1="470" y1="109.5" x2="477" y2="109.5"/>
+	<line class="st7" x1="473.5" y1="113" x2="473.5" y2="106"/>
+	<line class="st7" x1="577" y1="19.5" x2="584" y2="19.5"/>
+	<line class="st7" x1="580.5" y1="23" x2="580.5" y2="16"/>
+</g>
+<g>
+	<path class="st8" d="M382,47V23h62v24H382z"/>
+</g>
+<g transform="translate(700,362.8571)">
+	<text transform="matrix(1 0 0 1 -279 -331)" class="st1 st9">CPU</text>
+</g>
+<g>
+	<line class="st6" x1="388" y1="29.9" x2="418" y2="29.9"/>
+</g>
+<g transform="translate(700,373.1429)">
+	<text transform="matrix(1 0 0 1 -279 -331)" class="st1 st9">GPU</text>
+</g>
+<g>
+	<line class="st7" x1="388" y1="40.1" x2="418" y2="40.1"/>
+	<line class="st7" x1="400" y1="40.5" x2="407" y2="40.5"/>
+	<line class="st7" x1="403.5" y1="44" x2="403.5" y2="37"/>
+	<path class="st5" d="M382,47V23h62v24H382"/>
+</g>
+<g>
+	<path class="st8" d="M696,263.5h250v-250H696V263.5z"/>
+</g>
+<g transform="translate(937.0001,612.5)">
+	<text transform="matrix(1 0 0 1 -189 -324)" class="st0 st1 st2">Matrix Row M (Column N = 6)</text>
+</g>
+<g>
+	<line class="st5" x1="696" y1="263.5" x2="946" y2="263.5"/>
+	<line class="st5" x1="696" y1="13.5" x2="946" y2="13.5"/>
+	<line class="st5" x1="696" y1="263.5" x2="696" y2="261"/>
+	<line class="st5" x1="758.5" y1="263.5" x2="758.5" y2="261"/>
+	<line class="st5" x1="821" y1="263.5" x2="821" y2="261"/>
+	<line class="st5" x1="883.5" y1="263.5" x2="883.5" y2="261"/>
+	<line class="st5" x1="946" y1="263.5" x2="946" y2="261"/>
+	<line class="st5" x1="696" y1="13.5" x2="696" y2="16"/>
+	<line class="st5" x1="758.5" y1="13.5" x2="758.5" y2="16"/>
+	<line class="st5" x1="821" y1="13.5" x2="821" y2="16"/>
+	<line class="st5" x1="883.5" y1="13.5" x2="883.5" y2="16"/>
+	<line class="st5" x1="946" y1="13.5" x2="946" y2="16"/>
+</g>
+<g transform="translate(812,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(874.5,600.5)">
+	<text transform="matrix(1 0 0 1 -123 -325)" class="st0 st1 st3">0.5</text>
+</g>
+<g transform="translate(937,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">1</text>
+</g>
+<g transform="translate(999.5,600.5)">
+	<text transform="matrix(1 0 0 1 -123 -325)" class="st0 st1 st3">1.5</text>
+</g>
+<g transform="translate(1062,600.5)">
+	<text transform="matrix(1 0 0 1 -119 -325)" class="st0 st1 st3">2</text>
+</g>
+<g transform="translate(791,471.4999) rotate(-90)">
+	<text transform="matrix(1 0 0 1 310.4999 -119)" class="st0 st1 st2">GFLOPS</text>
+</g>
+<g>
+	<line class="st5" x1="696" y1="263.5" x2="696" y2="13.5"/>
+	<line class="st5" x1="946" y1="263.5" x2="946" y2="13.5"/>
+	<line class="st5" x1="696" y1="263.5" x2="698.5" y2="263.5"/>
+	<line class="st5" x1="696" y1="221.8" x2="698.5" y2="221.8"/>
+	<line class="st5" x1="696" y1="180.2" x2="698.5" y2="180.2"/>
+	<line class="st5" x1="696" y1="138.5" x2="698.5" y2="138.5"/>
+	<line class="st5" x1="696" y1="96.8" x2="698.5" y2="96.8"/>
+	<line class="st5" x1="696" y1="55.2" x2="698.5" y2="55.2"/>
+	<line class="st5" x1="696" y1="13.5" x2="698.5" y2="13.5"/>
+	<line class="st5" x1="946" y1="263.5" x2="943.5" y2="263.5"/>
+	<line class="st5" x1="946" y1="221.8" x2="943.5" y2="221.8"/>
+	<line class="st5" x1="946" y1="180.2" x2="943.5" y2="180.2"/>
+	<line class="st5" x1="946" y1="138.5" x2="943.5" y2="138.5"/>
+	<line class="st5" x1="946" y1="96.8" x2="943.5" y2="96.8"/>
+	<line class="st5" x1="946" y1="55.2" x2="943.5" y2="55.2"/>
+	<line class="st5" x1="946" y1="13.5" x2="943.5" y2="13.5"/>
+</g>
+<g transform="translate(808,596.5)">
+	<text transform="matrix(1 0 0 1 -122 -330.5)" class="st0 st1 st3">0</text>
+</g>
+<g transform="translate(808,554.8333)">
+	<text transform="matrix(1 0 0 1 -130 -330.5)" class="st0 st1 st3">0.2</text>
+</g>
+<g transform="translate(808,513.1667)">
+	<text transform="matrix(1 0 0 1 -130 -330.5)" class="st0 st1 st3">0.4</text>
+</g>
+<g transform="translate(808,471.5)">
+	<text transform="matrix(1 0 0 1 -130 -330.5)" class="st0 st1 st3">0.6</text>
+</g>
+<g transform="translate(808,429.8333)">
+	<text transform="matrix(1 0 0 1 -130 -330.5)" class="st0 st1 st3">0.8</text>
+</g>
+<g transform="translate(808,388.1667)">
+	<text transform="matrix(1 0 0 1 -122 -330.5)" class="st0 st1 st3">1</text>
+</g>
+<g transform="translate(808,346.5)">
+	<text transform="matrix(1 0 0 1 -130 -330.5)" class="st0 st1 st3">1.2</text>
+</g>
+<g>
+	<path class="st6" d="M696,244.8l0-45.8l0-43.8l0.1-39.6l0.2-12.5l0.4-35.4l0.8-14.6l1.6,87.5l3.2-62.5l6.4,35.4l12.8-60.4l25.6-2.1
+		l51.2,10.4l102.4,35.4"/>
+	<path class="st7" d="M696,261.4l0-4.2l0-8.3l0.1-14.6l0.2-18.8l0.4-18.8l0.8-8.3l1.6,29.2l3.2-16.7l6.4-10.4l12.8-4.2l25.6-14.6
+		l51.2,4.2l102.4,2.1"/>
+	<line class="st7" x1="693" y1="261.5" x2="700" y2="261.5"/>
+	<line class="st7" x1="696.5" y1="265" x2="696.5" y2="258"/>
+	<line class="st7" x1="693" y1="257.5" x2="700" y2="257.5"/>
+	<line class="st7" x1="696.5" y1="261" x2="696.5" y2="254"/>
+	<line class="st7" x1="693" y1="248.5" x2="700" y2="248.5"/>
+	<line class="st7" x1="696.5" y1="252" x2="696.5" y2="245"/>
+	<line class="st7" x1="693" y1="234.5" x2="700" y2="234.5"/>
+	<line class="st7" x1="696.5" y1="238" x2="696.5" y2="231"/>
+	<line class="st7" x1="693" y1="215.5" x2="700" y2="215.5"/>
+	<line class="st7" x1="696.5" y1="219" x2="696.5" y2="212"/>
+	<line class="st7" x1="693" y1="196.5" x2="700" y2="196.5"/>
+	<line class="st7" x1="696.5" y1="200" x2="696.5" y2="193"/>
+	<line class="st7" x1="694" y1="188.5" x2="701" y2="188.5"/>
+	<line class="st7" x1="697.5" y1="192" x2="697.5" y2="185"/>
+	<line class="st7" x1="696" y1="217.5" x2="703" y2="217.5"/>
+	<line class="st7" x1="699.5" y1="221" x2="699.5" y2="214"/>
+	<line class="st7" x1="699" y1="200.5" x2="706" y2="200.5"/>
+	<line class="st7" x1="702.5" y1="204" x2="702.5" y2="197"/>
+	<line class="st7" x1="705" y1="190.5" x2="712" y2="190.5"/>
+	<line class="st7" x1="708.5" y1="194" x2="708.5" y2="187"/>
+	<line class="st7" x1="718" y1="186.5" x2="725" y2="186.5"/>
+	<line class="st7" x1="721.5" y1="190" x2="721.5" y2="183"/>
+	<line class="st7" x1="744" y1="171.5" x2="751" y2="171.5"/>
+	<line class="st7" x1="747.5" y1="175" x2="747.5" y2="168"/>
+	<line class="st7" x1="795" y1="176.5" x2="802" y2="176.5"/>
+	<line class="st7" x1="798.5" y1="180" x2="798.5" y2="173"/>
+	<line class="st7" x1="897" y1="178.5" x2="904" y2="178.5"/>
+	<line class="st7" x1="900.5" y1="182" x2="900.5" y2="175"/>
+</g>
+<g>
+	<path class="st8" d="M874,48V23h62v25H874z"/>
+</g>
+<g transform="translate(1029,363.1429)">
+	<text transform="matrix(1 0 0 1 -116 -331)" class="st1 st9">CPU</text>
+</g>
+<g>
+	<line class="st6" x1="880" y1="30.1" x2="910" y2="30.1"/>
+</g>
+<g transform="translate(1029,373.8571)">
+	<text transform="matrix(1 0 0 1 -116 -331)" class="st1 st9">GPU</text>
+</g>
+<g>
+	<line class="st7" x1="880" y1="40.9" x2="910" y2="40.9"/>
+	<line class="st7" x1="892" y1="40.5" x2="899" y2="40.5"/>
+	<line class="st7" x1="895.5" y1="44" x2="895.5" y2="37"/>
+	<path class="st5" d="M874,48V23h62v25H874"/>
+</g>
+<g transform="translate(386,625)">
+	<text transform="matrix(1 0 0 1 245 -349)" class="st0 st1 st3">x10</text>
+</g>
+<g transform="translate(398,620)">
+	<text transform="matrix(1 0 0 1 250 -349)" class="st0 st1 st4">4</text>
+</g>
+<g transform="translate(386,625)">
+	<text transform="matrix(1 0 0 1 566 -350)" class="st0 st1 st3">x10</text>
+</g>
+<g transform="translate(398,620)">
+	<text transform="matrix(1 0 0 1 571 -350)" class="st0 st1 st4">6</text>
+</g>
+<text transform="matrix(1 0 0 1 99 307)" class="st10 st11">(a) Square Matrix</text>
+<text transform="matrix(1 0 0 1 412 307)" class="st10 st11">(b) Rectangular Matrix</text>
+<text transform="matrix(1 0 0 1 731.5 307)" class="st10 st11">(c) Very Thin Matrix (M&gt;&gt;N)</text>
+</svg>

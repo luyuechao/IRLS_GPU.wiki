@@ -16,10 +16,10 @@ Figure 1: CPU vs GPU on QRCP
 ##Test 2:Iteratively Reweighted Least-squares (IRLS) 
 Different from test 1, IRLS performance is metered by calculation time instead of GFLOPS, because GPU and CPU implementation has different number of iterations before convergence. The tag on the figure shows the number of iterations before convergence.
 * Test condition 
-    1/3 of the sample points are corrupted.
-    The iteration limit is set to 1000.
-![[images/IRLS.png]]
+    1. 1/3 of the sample points are corrupted.
+    2. The iteration limit is set to 1000.
+[[images/IRLS.png]]
 Figure2 : IRLS benchmark
 
-The result shows that GPU implementation can not handle well the problem of M>>N, (or just a software bug by me). In a of conditions, GPU does converge under 1000 iterations. The least square solution by QRCP is solved by [magma_sgels3_gpu()](http://icl.cs.utk.edu/projectsfiles/magma/doxygen/group__magma__gels.html#ga6102400f064b371575a8f575eb5cf0de) provided by MAGMA. The function provided by cusolver also shows inclination of being difficult to converge.
+  The result shows that GPU implementation can not handle well the problem of M>>N, (or just a software bug by me). In a of conditions, GPU does converge under 1000 iterations. The least square solution by QRCP is solved by [magma_sgels3_gpu()](http://icl.cs.utk.edu/projectsfiles/magma/doxygen/group__magma__gels.html#ga6102400f064b371575a8f575eb5cf0de) provided by MAGMA. The function provided by cusolver also shows inclination of being difficult to converge.
 

@@ -24,3 +24,4 @@ Figure2 : IRLS benchmark
   The result shows that GPU implementation can not handle the problem of M>>N better than CPU. In some conditions, GPU does converge under 1000 iterations. CPU solution shows faster and more robust for M>>N. 
   The least square solution on GPU by QRCP is solved by [magma_sgels3_gpu()](http://icl.cs.utk.edu/projectsfiles/magma/doxygen/group__magma__gels.html#ga6102400f064b371575a8f575eb5cf0de) provided by MAGMA. The function provided by cusolver also shows inclination of being difficult to converge.
 
+

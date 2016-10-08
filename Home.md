@@ -11,7 +11,7 @@
 ##Test 1: QR decomposition on CPU and GPU
 QR decomposition with column pivoting (QRCP) is tested by different shapes and sizes of matrices.
 Fig.1(a) and (b) show that GPU have advatange in calculating squarelike matrices. While Fig.1(c) shows that for very thin matrices (column = 6), CPU is faster due to higher performance of sequential processing.
-![](images/QRCP_CPU_VS_GPU.png)
+[(images/QRCP_CPU_VS_GPU.png)]
 Figure 1: CPU vs GPU on QRCP
 ##Test 2:Iteratively Reweighted Least-squares (IRLS) 
 Different from test 1, IRLS performance is metered by calculation time instead of GFLOPS, because GPU and CPU implementation has different number of iterations before convergence. The tag on the figure shows the number of iterations before convergence.
